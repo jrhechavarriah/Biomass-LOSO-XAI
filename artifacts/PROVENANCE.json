@@ -1,0 +1,31 @@
+{
+  "package": "Biomass-LOSO-XAI",
+  "package_version": "2.0.0",
+  "artifact_type": "paper_companion_historical_evidence",
+  "description": "Public paper-companion artifacts derived from frozen historical LOSO experiment evidence. These files contain historical results; they are not outputs of a new retraining run.",
+  "sources": {
+    "HISTORICAL_SPLIT_MANIFEST.csv": {
+      "sha256": "66d0ad8554ec6c7cba3f3857df944e8828e58368f35d135a0523fc6ac4c3ff8a",
+      "rows": 4284
+    },
+    "REFERENCE_24_RUNS_MASTER.csv": {
+      "sha256": "080c407b0a2dbd8e4a46f95ad03aefe2d396342866482a7d1164f89b3ebfad45",
+      "rows": 24
+    }
+  },
+  "public_artifacts": {
+    "split_manifest.csv": {
+      "sha256": "4a9b3fc7ca59624d5451a9f35edf90689f9a3d638760f72a43dc0d3dffcd01ca",
+      "rows": 4284,
+      "columns": 5
+    },
+    "seed_level_metrics.csv": {
+      "sha256": "252c7eb80f150e34229600205d04c5caa81c17a254e8f75748aca2934d356354",
+      "rows": 24,
+      "columns": 54,
+      "excluded_source_columns": [
+        "checkpoint_path"
+      ]
+    }
+  }
+}

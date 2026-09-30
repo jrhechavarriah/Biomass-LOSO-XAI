@@ -1,0 +1,118 @@
+# Biomass-LOSO-XAI
+# Paper Companion Configuration
+# Version: 2.0.0
+#
+# This configuration documents the experimental protocol used for the
+# multi-seed leave-one-state-out (LOSO) evaluation reported in the paper.
+
+project:
+  name: "Biomass-LOSO-XAI"
+  companion_version: "2.0.0"
+  task: "pasture_biomass_regression"
+
+data:
+  image_size: 224
+  held_out_states:
+    - NSW
+    - Tas
+    - Vic
+    - WA
+
+targets:
+  - Dry_Clover_g
+  - Dry_Dead_g
+  - Dry_Green_g
+  - Dry_Total_g
+  - GDM_g
+
+experiment:
+  seeds:
+    - 42
+    - 123
+    - 2025
+
+  models:
+    - resnet50
+    - efficientnet_b0
+
+  batch_size: 16
+  max_epochs: 50
+  patience: 5
+
+validation:
+  strategy: "seeded_internal_random_split"
+  validation_fraction: 0.20
+  random_generator: "numpy.random.default_rng"
+  random_generator_seed: "experiment_seed"
+  procedure:
+    - "construct internal pool from all non-held-out states"
+    - "create index array for internal pool"
+    - "shuffle indices with np.random.default_rng(seed)"
+    - "val_size = max(1, int(0.2 * len(indices)))"
+    - "validation indices = shuffled indices[:val_size]"
+    - "training indices = shuffled indices[val_size:]"
+  test_strategy: "leave_one_state_out"
+
+augmentation:
+  train:
+    resize:
+      - 224
+      - 224
+    horizontal_flip_probability: 0.5
+    vertical_flip_probability: 0.2
+    rotation_degrees: 10
+
+  evaluation:
+    resize:
+      - 224
+      - 224
+    stochastic_augmentation: false
+
+normalization:
+  scheme: "ImageNet"
+  mean:
+    - 0.485
+    - 0.456
+    - 0.406
+  std:
+    - 0.229
+    - 0.224
+    - 0.225
+
+pretrained_weights:
+  resnet50: "IMAGENET1K_V2"
+  efficientnet_b0: "IMAGENET1K_V1"
+
+optimizer:
+  name: "AdamW"
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+
+model_head:
+  dropout: 0.3
+  output_dimension: 5
+  output_activation: "Softplus"
+
+training_objective:
+  name: "log_space_mse"
+  expression: "MSE(log1p(prediction), log1p(target))"
+
+evaluation_metric:
+  name: "WRMSLE"
+  implementation: "sqrt(mean((log1p(prediction) - log1p(target))^2))"
+  target_weighting: "equal contribution through element-wise mean"
+
+early_stopping:
+  monitor: "validation_WRMSLE"
+  patience: 5
+  restore_best_model: true
+
+xai:
+  method: "Grad-CAM"
+  paper_model: "resnet50"
+  paper_seed: 42
+  target: "Dry_Total_g"
+  selection:
+    per_state_lowest_error: 5
+    per_state_highest_error: 5
+    total_maps: 40

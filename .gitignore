@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Biomass-LOSO-XAI local experiment outputs
+/outputs/
+*.pth
+*.pt
+
+# Local datasets and large model artifacts
+/data/
+/datasets/
+*.ckpt
+
+# ------------------------------------------------------------
+# Local reconstruction / intermediate artifacts
+# ------------------------------------------------------------
+/artifacts/historical_reconstruction/
+
+# Local script backups and visual-audit intermediates
+/scripts/*_BACKUP.py
+/scripts/*_PRE_VISUAL_AUDIT.py
+/scripts/*_BEFORE_SEABORN_FIX.py
+
+# Superseded reconstructed supplementary-figure generator
+/scripts/reproduce_supplementary_figure_s1.py
+/paper_supplementary_submission/

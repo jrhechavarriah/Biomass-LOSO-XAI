@@ -1,0 +1,8 @@
+Biomass-LOSO-XAI environment versions
+Python: 3.12.14 | packaged by conda-forge | (main, Sep  1 2026, 15:45:54) [MSC v.1944 64 bit (AMD64)]
+Platform: Windows-11-10.0.26200-SP0
+PyTorch: 2.13.0+cu130
+Torchvision: 0.28.0+cu130
+Pandas: 2.3.3
+NumPy: 2.5.2
+Matplotlib: 3.10.7

@@ -1,0 +1,7 @@
+name: biomass
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+prefix: C:\Users\jhechavarria\AppData\Local\miniforge3\envs\biomass

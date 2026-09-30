@@ -1,0 +1,36 @@
+BIOMASS-LOSO-XAI EDITORIAL ARTIFACT FREEZE
+====================================================================================================
+
+MAIN FIGURES
+----------------------------------------------------------------------------------------------------
+8469d5d1b39eff039c3cf23e3f31e14e21879278008ba3d0324f3d3c7f2157d8  figures/figure1_horizontal_rotated_with_metadata.png
+2dc90f648ffef5f41a1dafb5cfc6ba14c2ad05f36a4b3355a14eba36a2d55835  figures/figure2_eda_boxplot.png
+9fd07f6a5665a970cf4683ecf40614ecdca8fcd57b54e84a0a775fdd882ce2c5  figures/figure3_multiseed_loso_cascade_design.png
+5d687b6d71f0586072fc7b45bacde8ff86f9bfd3f5eb812fe7063aa0ed95b092  figures/figure4_validation_test_gap_resnet50.png
+d00bf5d7529db02354e64b554718fccf206eeaacf0a1835ff39e42951ad4b762  figures/figure5_validation_test_gap_efficientnet_b0.png
+5ddccdd88c7c4fdb004759bbd23ce780bcfc1af636bbf7918bf4165aaeb431b7  figures/figure6_model_comparison_loso.png
+6171594e3c473f42ee35249e4da62e24f1e0582788e9297134bf98fecc78ffff  figures/figure7_rf_vs_cnn.png
+af1952d9731f7d56a9a323409a5a464a7bb600c799cfa429924205c78a8d1ed4  figures/figure8_gradcam_worst_cases_mosaic_scale.png
+9ddddfd97354bc4d64d65059807dea049aef7adf707c20d46b1e1dfed48f8c5b  figures/figure9_wa_gradcam_spatial_attention.png
+
+SUPPLEMENTARY FIGURES PNG
+----------------------------------------------------------------------------------------------------
+a433361ad326ad439b16d4e23740906f57e3122401f2208d4768fd983ea559e7  figures/supplementary/Figure_S1_component_wise_absolute_error_distribution.png
+c9bf9c48fb043161951ed2662b0df39515b3d5a9c19598e1fa83f80b9fb86f1a  figures/supplementary/Figure_S2_gradcam_NSW.png
+c213fa3d5ef4c213fbd5ea3038f8df5d435e72278a2631a880c7a89a79735429  figures/supplementary/Figure_S3_gradcam_Tas.png
+4a75973af5eab4cfe1b09afde70b1ab9b4855590d970afb197e1cb6ac6ce77cd  figures/supplementary/Figure_S4_gradcam_Vic.png
+4e38f37f135f5053bc606f3c285d3f96fa2b8f4a4c3e7345cf855a07d0d9d733  figures/supplementary/Figure_S5_gradcam_WA.png
+
+SUPPLEMENTARY FIGURES PDF
+----------------------------------------------------------------------------------------------------
+aa5574b8c56d2b3dde31e265caa8acc383eb89ea6fb54a7e9e93a4dcc95f971a  figures/supplementary/Figure_S1_component_wise_absolute_error_distribution.pdf
+a311a4ca97ba2c486852ba452c9b10f8eb9756a664cbc96443250e3d1a943966  figures/supplementary/Figure_S2_gradcam_NSW.pdf
+c2c97463946baf9631a050c87ada7411d936366e421350eda3e051a5c76d8ffb  figures/supplementary/Figure_S3_gradcam_Tas.pdf
+0108ef20ac71a5d009fb115240282ea8eed4a1fcdeee6571d5087dbb722c4f7a  figures/supplementary/Figure_S4_gradcam_Vic.pdf
+154ec9ca29412c397d29e1d12924b6e28a357d910396c48d1b51b1b62d956a82  figures/supplementary/Figure_S5_gradcam_WA.pdf
+
+SUPPLEMENTARY TABLES
+----------------------------------------------------------------------------------------------------
+840553aabe8ce6a5c468b059bdb2022e38ca7e53c0a726887aa784f968d0a2dc  tables/supplementary/Table_S1_complete_seed_level_loso_metrics.csv
+0a77c17bd98b07eb950ef653af1323a389b9bcbcfd2431c4e24b7b539530f169  tables/supplementary/Table_S2_aggregated_loso_metrics_across_seeds.csv
+f8e36bdbb802cc2d1613fa073b6ecc362833d938caef3a4be862f6a9352548be  tables/supplementary/Table_S2_mean_sd_human_readable.csv
