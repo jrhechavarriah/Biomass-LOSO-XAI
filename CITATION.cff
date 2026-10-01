@@ -14,8 +14,6 @@ authors:
 
 repository-code: "https://github.com/jrhechavarriah/Biomass-LOSO-XAI"
 
-repository-artifact: "https://doi.org/XXXX"
-
 version: "2.0.0"
 
 license: "MIT"
