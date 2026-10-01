@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+
+message: "If you use this repository, please cite the associated research article and the archived Zenodo release."
+
+title: "Biomass-LOSO-XAI: Multi-Seed LOSO Validation and Explainable AI for Agricultural Deep Learning"
+
+type: software
+
+authors:
+  - family-names: "Hechavarria-Hernandez"
+    given-names: "Jesus R."
+    affiliation: "Research Group on Artificial Intelligence, Complex Systems and Sustainable Innovation (AICS2I), Universidad ECOTEC, Samborondon, Ecuador"
+    orcid: "https://orcid.org/0000-0002-9013-8665"
+
+repository-code: "https://github.com/jrhechavarriah/Biomass-LOSO-XAI"
+
+repository-artifact: "https://doi.org/XXXX"
+
+version: "2.0.0"
+
+license: "MIT"
+
+keywords:
+  - agricultural computer vision
+  - biomass estimation
+  - deep learning
+  - domain generalization
+  - leave-one-state-out validation
+  - explainable artificial intelligence
+  - Grad-CAM
+  - reproducible research
+
+abstract: >
+  Reproducibility companion repository for the study
+  "Evaluating Domain Generalization in Agricultural Deep Learning through
+  Multi-Seed LOSO Validation and Explainable AI".
+  The repository provides source code, experimental configurations,
+  machine-readable results, and computational workflows for evaluating
+  spatial generalization of deep learning models for pasture biomass estimation.
